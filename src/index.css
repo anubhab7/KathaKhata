@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background-color: #FDFBF7;
+  color: #1A1A2E;
+  font-family: 'Hind', 'Noto Sans Devanagari', 'Noto Sans Bengali', 'Noto Sans Tamil', 'Noto Sans Telugu', system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (max-width: 480px) {
+  body { font-size: 16px; }
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Lora', Georgia, serif;
+  color: #1A1A2E;
+  letter-spacing: -0.01em;
+}
+
+button:focus-visible, a:focus-visible, [tabindex]:focus-visible {
+  outline: 3px solid #E88A00;
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
+.kk-waveform {
+  display: inline-flex;
+  gap: 3px;
+  align-items: flex-end;
+  height: 40px;
+}
+.kk-waveform span {
+  width: 4px;
+  background: #E88A00;
+  border-radius: 2px;
+  animation: wave 1s ease-in-out infinite;
+}
+.kk-waveform span:nth-child(1) { animation-delay: 0s; height: 20%; }
+.kk-waveform span:nth-child(2) { animation-delay: .1s; height: 60%; }
+.kk-waveform span:nth-child(3) { animation-delay: .2s; height: 90%; }
+.kk-waveform span:nth-child(4) { animation-delay: .3s; height: 50%; }
+.kk-waveform span:nth-child(5) { animation-delay: .4s; height: 80%; }
+.kk-waveform span:nth-child(6) { animation-delay: .5s; height: 30%; }
+.kk-waveform span:nth-child(7) { animation-delay: .6s; height: 70%; }
+.kk-waveform span:nth-child(8) { animation-delay: .7s; height: 45%; }
+
+@keyframes wave {
+  0%, 100% { transform: scaleY(0.4); }
+  50% { transform: scaleY(1); }
+}
+
+.jargon {
+  text-decoration: underline wavy #E88A00;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}

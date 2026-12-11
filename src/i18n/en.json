@@ -1,0 +1,186 @@
+{
+  "lang": { "name": "English", "native": "English" },
+  "common": {
+    "next": "Next",
+    "previous": "Previous",
+    "skip": "Skip",
+    "continue": "Continue",
+    "accept": "Accept",
+    "decline": "Decline",
+    "play": "Play",
+    "pause": "Pause",
+    "close": "Close",
+    "join": "Join",
+    "verify": "Check with SEBI",
+    "learnMore": "Learn more",
+    "restartTour": "Restart Demo Tour",
+    "demoMode": "DEMO MODE: Simulation built for CDSL Reimagine Ideathon 2026 by Team Ad Astra, XLRI Jamshedpur.",
+    "whatsSimulated": "What's simulated?",
+    "demoData": "Demo data",
+    "simulatedForDemo": "Simulated data for demo"
+  },
+  "nav": {
+    "home": "Home",
+    "goals": "Goals",
+    "safety": "Safety",
+    "dashboard": "Dashboard"
+  },
+  "onboarding": {
+    "title": "Welcome to KhataKatha",
+    "step1": "Enter your mobile number",
+    "step2": "Enter the OTP we sent you",
+    "step3": "Your consent matters",
+    "mobileLabel": "Mobile number",
+    "otpLabel": "4-digit OTP",
+    "useDemoOtp": "Use demo OTP: 1234",
+    "consentTitle": "DPDP Act 2023 Consent",
+    "consentBody": "KhataKatha will access your Consolidated Account Statement (CAS), holdings and transactions from CDSL to generate your monthly story. Your data stays encrypted and you can withdraw consent anytime.",
+    "consentCheckbox": "I understand and consent",
+    "declined": "Without consent we cannot show your story. You can change your mind anytime."
+  },
+  "home": {
+    "greeting": "Namaste Sunita ji!",
+    "monthStory": "Your November story is ready",
+    "playStory": "Play 60-second story",
+    "totalValue": "Total value",
+    "holdings": "Holdings",
+    "changeMonth": "Change this month",
+    "goalCard": "Beti ki padhai: 62% on track",
+    "marketMood": "Nifty fell 6% this month. Stay calm.",
+    "seeHistory": "See history",
+    "tiles": {
+      "bolo": "Bolo Khata",
+      "goal": "Mera Goal",
+      "ruko": "Ruko Socho",
+      "asli": "Asli Check"
+    }
+  },
+  "story": {
+    "monthly": "Namaste Sunita ji. This November, your total investments are worth forty eight thousand two hundred rupees. You own three holdings: one diversified equity fund, one government bond, and one index ETF. This month, the market fell six percent, but your SIP continued as planned. Your goal, your daughter's education, is sixty two percent on track. Remember, slow and steady wins the race. Jai Hind."
+  },
+  "bolo": {
+    "title": "Bolo Khata",
+    "tapJargon": "Tap any underlined word to learn what it means."
+  },
+  "goal": {
+    "title": "Mera Goal",
+    "addNew": "+ Add a new goal",
+    "suitabilityTitle": "Quick self-check",
+    "q1": "When do you need the money?",
+    "q1a": ["Less than 1 year", "1 to 5 years", "5+ years"],
+    "q2": "How would a 20% temporary fall feel?",
+    "q2a": ["Very worrying", "Manageable", "No concern"],
+    "q3": "How much can you set aside every month? (₹)",
+    "resultTitle": "Education, not advice",
+    "resultBody": "For a 5+ year goal with manageable risk, people typically compare equity-oriented index funds via SIP. This is education, not a product recommendation.",
+    "goals": {
+      "retirement": "Retirement",
+      "home": "New Home",
+      "emergency": "Emergency Fund",
+      "wedding": "Child's Wedding",
+      "custom": "Custom goal"
+    }
+  },
+  "ruko": {
+    "title": "Ruko Socho — Pause before you panic",
+    "scenario": "Your SIP in a Diversified Equity Fund. Market is down 6% this month.",
+    "cancel": "Cancel SIP",
+    "pause": "Pause for 1 month",
+    "interstitialTitle": "Before you decide, see what history shows",
+    "chartNote": "Past performance does not guarantee future results.",
+    "stillCancel": "I still want to cancel",
+    "pauseInstead": "Pause instead",
+    "yourChoice": "The choice is always yours."
+  },
+  "asli": {
+    "title": "Asli Check",
+    "placeholder": "Enter adviser name or UPI handle",
+    "verified": "Verified intermediary. Registration No. INA000012345.",
+    "fraud": "WARNING. Not registered with SEBI. Likely fraud.",
+    "unknown": "Not found in SEBI register. Proceed with caution."
+  },
+  "saheli": {
+    "title": "Saheli Circles",
+    "nextMeeting": "Next meeting",
+    "members": "members",
+    "joinedToast": "Welcome! You will get meeting reminders on WhatsApp."
+  },
+  "fraud": {
+    "title": "Fraud Shield",
+    "scammed": "I have been scammed",
+    "types": {
+      "whatsapp": { "title": "WhatsApp tips group", "desc": "Strangers promising guaranteed profits in a group chat." },
+      "app": { "title": "Fake trading app", "desc": "Apps outside Play Store promising high returns." },
+      "sebi": { "title": "SEBI impersonation call", "desc": "Callers claiming to be SEBI asking for money or OTP." },
+      "guarantee": { "title": "Guaranteed return scheme", "desc": "No legitimate scheme can guarantee stock market returns." },
+      "deepfake": { "title": "Celebrity deepfake ad", "desc": "AI-generated videos of celebrities endorsing schemes." },
+      "dabba": { "title": "Dabba trading", "desc": "Illegal off-exchange betting dressed up as trading." }
+    }
+  },
+  "rights": {
+    "title": "Know Your Rights",
+    "items": [
+      { "t": "Right to information", "b": "You can ask for full details about any investment product." },
+      { "t": "Right to KYC portability", "b": "Your KYC moves with you across intermediaries." },
+      { "t": "Right to fair pricing", "b": "You deserve transparent fees and charges." },
+      { "t": "Right to grievance redressal (SCORES)", "b": "File complaints via SEBI's SCORES portal." },
+      { "t": "Right to nomination", "b": "Nominate a family member for your demat account." },
+      { "t": "Right to depository statements", "b": "Receive your CAS from CDSL every month." },
+      { "t": "Right to data privacy", "b": "Your data is protected under DPDP Act 2023." },
+      { "t": "Right to withdraw consent", "b": "You can withdraw consent anytime without penalty." }
+    ]
+  },
+  "whatsapp": {
+    "title": "WhatsApp Simulation",
+    "verified": "CDSL KhataKatha",
+    "explain": "Explain my holdings",
+    "isSafe": "Is Groww safe?",
+    "cancelSip": "cancel SIP"
+  },
+  "ivr": {
+    "title": "IVR Simulation (for feature phones)",
+    "prompt": "Press 1 for Hindi, 2 for English, 3 for Bengali, 4 for Tamil, 5 for Telugu, 6 for Marathi",
+    "calling": "Call in progress"
+  },
+  "dashboard": {
+    "title": "Admin Dashboard",
+    "subtitle": "What CDSL and SEBI see",
+    "kpis": {
+      "storyOpened": "Story opened",
+      "pauseOverCancel": "Pause over Cancel",
+      "womenInCircles": "Women in Circles",
+      "goalSet": "Goal set"
+    },
+    "growthTitle": "Opt-in growth (12 months)",
+    "langDistTitle": "Language distribution"
+  },
+  "tour": {
+    "welcomeTitle": "Welcome to KhataKatha Demo",
+    "welcomeBody": "This is a simulation of how KhataKatha would work for Sunita, a first-time investor from Varanasi. We will walk you through every step. You can choose different paths at each stage.",
+    "start": "Start Demo Tour",
+    "skipAll": "Skip, I'll Explore Myself",
+    "steps": [
+      "Pick your language. We support 22 in production, 6 in this demo.",
+      "Before anything, Sunita gives explicit consent under DPDP Act 2023. Try tapping Accept.",
+      "Sunita's monthly story is ready. Tap Play to hear it in her chosen language.",
+      "The 60-second story summarises her November holdings in her own language.",
+      "Any word she does not understand, she can tap. Try tapping 'NAV'.",
+      "She has a goal: her daughter's education. Let's see progress.",
+      "Want to add your own goal? Try 'Retirement' or 'New Home'.",
+      "Markets fell 6%. Watch what happens when Sunita tries to cancel her SIP.",
+      "Sunita gets a WhatsApp message from 'tipsguru@okaxis'. Let's verify it.",
+      "Join a local women-led investor circle in Varanasi.",
+      "The always-on safety net.",
+      "Finally, what CDSL and SEBI see: aggregated, anonymised KPIs."
+    ]
+  },
+  "jargon": {
+    "NAV": "Net Asset Value — the price per unit of a mutual fund, calculated once a day.",
+    "SIP": "Systematic Investment Plan — a fixed amount invested regularly, typically monthly.",
+    "ETF": "Exchange Traded Fund — a basket of securities you can buy like a single share.",
+    "CAS": "Consolidated Account Statement — a monthly summary of all your demat holdings.",
+    "ISIN": "A 12-character unique identifier for any security.",
+    "equity": "Equity means ownership in a company through its shares.",
+    "demat": "Dematerialised — shares held electronically, not on paper."
+  }
+}

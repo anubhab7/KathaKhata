@@ -1,0 +1,7 @@
+[
+  { "id": "c1", "name": "Varanasi Mahila Nivesh Mandal", "leader": "Kamala Singh", "members": 42, "next": "2026-12-18", "avatar": "https://ui-avatars.com/api/?name=Kamala+Singh&background=1B2663&color=fff" },
+  { "id": "c2", "name": "Lucknow Behen Savings Group", "leader": "Priyanka Yadav", "members": 28, "next": "2026-12-20", "avatar": "https://ui-avatars.com/api/?name=Priyanka+Yadav&background=1B7F4C&color=fff" },
+  { "id": "c3", "name": "Prayagraj Sakhi Saver Circle", "leader": "Radha Mishra", "members": 35, "next": "2026-12-22", "avatar": "https://ui-avatars.com/api/?name=Radha+Mishra&background=E88A00&color=fff" },
+  { "id": "c4", "name": "Allahabad Didi Nivesh Samooh", "leader": "Sunita Pandey", "members": 19, "next": "2026-12-27", "avatar": "https://ui-avatars.com/api/?name=Sunita+Pandey&background=B72D2D&color=fff" },
+  { "id": "c5", "name": "Mirzapur Mahila Dhan Samiti", "leader": "Anita Devi", "members": 51, "next": "2026-12-29", "avatar": "https://ui-avatars.com/api/?name=Anita+Devi&background=1F8FD1&color=fff" }
+]

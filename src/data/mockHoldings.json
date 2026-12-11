@@ -1,0 +1,9 @@
+{
+  "totalValue": 48200,
+  "monthChangePct": 2.4,
+  "items": [
+    { "isin": "INF209K01BR9", "type": "Diversified Equity Fund", "units": 112.4, "value": 24500 },
+    { "isin": "IN0020230036", "type": "Government Bond", "units": 18, "value": 14200 },
+    { "isin": "INF204KB14I2", "type": "Index ETF", "units": 42, "value": 9500 }
+  ]
+}
